@@ -1,22 +1,23 @@
-# 🛠️ IT Incident Management System
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=IT+Service+Desk+Management;Incident+Tracking+%26+Resolution;SLA+Monitoring+%26+Root+Cause+Analysis](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=2F81F7\&center=true\&vCenter=true\&width=650\&lines=IT+Service+Desk+Management;Incident+Tracking+%26+Resolution;SLA+Monitoring+%26+Root+Cause+Analysis)" alt="Typing SVG" />
-\</p>
+<h1 align="center">🛠️ IT Incident Management System</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11+-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-Database%20Queries-orange?logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-Database%20Queries-orange?logo=databricks\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=IT+Service+Desk+Management;Incident+Tracking+%26+Resolution;SLA+Monitoring+%26+Root+Cause+Analysis" alt="Typing SVG"/>
+</p>
 
-\<p align="center">
-&#x20; \<b>A Python-based IT Service Desk platform for managing incidents, tracking technical issues, monitoring SLAs, and improving operational visibility.\</b>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white"/>
+</p>
+
+<p align="center">
+  <b>A Python-based IT Service Desk platform for incident tracking, troubleshooting, SLA monitoring and resolution management.</b>
+</p>
 
 ---
+
 
 ## 📌 Overview
 
