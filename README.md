@@ -247,7 +247,7 @@ The exact commands will be added after the API and dashboard entry points are im
 
 **Aditya Dhande**
 
-\<p align="left">   \<a href="[https://github.com/adiii-dhande](https://github.com/adiii-dhande)">     \<img src="[https://img.shields.io/badge/GitHub-Aditya%20Dhande-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aditya%20Dhande-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/aditya-dhande-17a851255/](https://www.linkedin.com/in/aditya-dhande-17a851255/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+
 
 ---
 
