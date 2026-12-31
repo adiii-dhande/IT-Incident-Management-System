@@ -251,6 +251,4 @@ The exact commands will be added after the API and dashboard entry points are im
 
 ---
 
-\<p align="center">
-&#x20; \<i>Built to explore real-world IT Service Desk and Application Support workflows.\</i>
-\</p>
+
