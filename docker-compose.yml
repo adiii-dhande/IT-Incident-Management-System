@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: incident, POSTGRES_PASSWORD: "${DB_PASSWORD:-localdev}", POSTGRES_DB: incidents}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD", "pg_isready", "-U", "incident"], interval: 3s, retries: 20}
+  api:
+    build: .
+    command: sh -c "python -m app.seed && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    environment:
+      DATABASE_URL: "postgresql+psycopg://incident:${DB_PASSWORD:-localdev}@db:5432/incidents"
+      JWT_SECRET: "${JWT_SECRET:-}"
+      DEMO_PASSWORD: "${DEMO_PASSWORD:-DemoPass123!}"
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: {db: {condition: service_healthy}}
+  dashboard:
+    build: .
+    command: streamlit run dashboard.py --server.address 0.0.0.0
+    environment: {API_URL: "http://api:8000"}
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on: [api]
+volumes: {pgdata: {}}
